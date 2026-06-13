@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:700px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    padding:30px;
+    color:white;
+    box-shadow:0 15px 40px rgba(0,0,0,0.35);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    opacity:0.8;
+    margin-bottom:25px;
+}
+
+.input-group{
+    position:relative;
+}
+
+input{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    outline:none;
+}
+
+.meter-container{
+    margin-top:20px;
+}
+
+.meter{
+    height:14px;
+    background:rgba(255,255,255,0.15);
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.meter-fill{
+    height:100%;
+    width:0%;
+    transition:0.4s;
+}
+
+.score-box{
+    display:flex;
+    justify-content:space-between;
+    margin-top:12px;
+    font-weight:bold;
+}
+
+.stats{
+    margin-top:25px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    padding:15px;
+    border-radius:12px;
+}
+
+.card h3{
+    font-size:14px;
+    opacity:0.8;
+    margin-bottom:8px;
+}
+
+.card p{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.feedback{
+    margin-top:25px;
+}
+
+.feedback h2{
+    margin-bottom:10px;
+}
+
+.feedback ul{
+    list-style:none;
+}
+
+.feedback li{
+    background:rgba(255,255,255,0.08);
+    padding:10px;
+    border-radius:10px;
+    margin-bottom:8px;
+}
+
+.good{
+    border-left:4px solid #22c55e;
+}
+
+.warning{
+    border-left:4px solid #f59e0b;
+}
+
+.bad{
+    border-left:4px solid #ef4444;
+}
+
+.footer{
+    text-align:center;
+    margin-top:20px;
+    opacity:0.7;
+    font-size:14px;
+}

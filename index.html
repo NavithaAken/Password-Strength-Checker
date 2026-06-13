@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Password Strength Analyzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Password Strength Analyzer</h1>
+    <p class="subtitle">
+        Analyze password strength using pattern detection, entropy estimation,
+        and intelligent scoring.
+    </p>
+
+    <div class="input-group">
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter a password..."
+        >
+    </div>
+
+    <div class="meter-container">
+        <div class="meter">
+            <div class="meter-fill" id="meterFill"></div>
+        </div>
+
+        <div class="score-box">
+            <span id="strength">Very Weak</span>
+            <span id="score">0/100</span>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="card">
+            <h3>Entropy</h3>
+            <p id="entropy">0 bits</p>
+        </div>
+
+        <div class="card">
+            <h3>Length</h3>
+            <p id="length">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Character Sets</h3>
+            <p id="variety">0</p>
+        </div>
+    </div>
+
+    <div class="feedback">
+        <h2>Feedback</h2>
+        <ul id="feedbackList">
+            <li class="warning">Enter a password to begin analysis.</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        Intelligent Password Security Analyzer
+    </div>
+</div>
+
+</body>
+<script src="script.js"></script>
+</html>
